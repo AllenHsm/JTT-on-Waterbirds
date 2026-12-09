@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Waterbirds dataset (~1 GB) and experiment outputs stay local.
+# No trailing slash: data is a symlink, which a dir-only pattern misses.
+/data
+/runs
+.DS_Store
