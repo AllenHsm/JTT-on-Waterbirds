@@ -1,0 +1,23 @@
+[project]
+name = "wbjtt"
+version = "0.1.0"
+description = "ERM vs. JTT on Waterbirds under training-label noise (11-785 course project)"
+requires-python = ">=3.10"
+dependencies = [
+    "matplotlib",
+    "numpy",
+    "pandas",
+    "pillow",
+    "torch>=2.0",
+    "torchvision>=0.15",
+]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.setuptools]
+packages = ["wbjtt"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
